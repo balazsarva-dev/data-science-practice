@@ -18,6 +18,8 @@ Jupyter notebooks from my data science learning path (Codecademy and self-study,
 | `hurricane` | Processing hurricane records with plain Python data structures |
 | `stack_overflow` | Analysis of the Stack Overflow developer survey* |
 | `jeopardy` | Filtering and aggregating Jeopardy! questions* |
+| `airline` | ~130,000 flights: how coach and first-class prices relate to each other, to night and weekend flights |
+| `mushroom` | Comparing mushroom species through their attributes, with clear visualisations |
 
 \* The raw CSVs (35–50 MB) are not included; download them from the Codecademy project pages.
 
